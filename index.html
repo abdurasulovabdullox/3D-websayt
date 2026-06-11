@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Reclaim — Maximum Value for Your Phone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+
+<!-- ambient progress rail -->
+<div class="progress" id="progress">
+  <div class="tick on"></div>
+  <div class="tick"></div>
+  <div class="tick"></div>
+  <div class="tick"></div>
+</div>
+
+<!-- nav -->
+<nav class="nav">
+  <div class="brand"><span class="dot"></span>RECLAIM</div>
+  <div class="links">
+    <a href="#how">How it works</a>
+    <a href="#devices">Devices</a>
+    <a href="#value">Valuation</a>
+    <a href="#" class="pill">Sign in</a>
+  </div>
+</nav>
+
+<!-- ============ SECTION 1 — HERO ============ -->
+<section class="section center" id="hero" data-screen-label="Hero">
+  <div class="inner">
+    <span class="eyebrow">Premium device trade-in</span>
+    <h1 class="display">Your old phone.<br /><span class="grad">Its new maximum value.</span></h1>
+    <p class="lead" style="margin-left:auto;margin-right:auto">A cinematic, AI-assisted valuation engine that reads your device down to the component — and pays you what it's truly worth. No lowballs. No waiting.</p>
+    <div class="cta-row" style="justify-content:center">
+      <button class="btn" id="cta-main">Get valuation in 10 seconds <span class="arr">→</span></button>
+      <button class="btn ghost">Watch the process</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 2 — HOW IT WORKS ============ -->
+<section class="section" id="how" data-screen-label="How it works">
+  <div class="inner">
+    <span class="eyebrow">The process</span>
+    <h2 class="display">A complete<br /><span class="grad">teardown evaluation.</span></h2>
+    <div class="cards" id="how-cards">
+      <div class="card">
+        <div class="num">01</div>
+        <div><h3>Deep component scan</h3><p>Our system inspects the chassis, display, battery health, and camera array — the parts that actually drive resale value.</p></div>
+      </div>
+      <div class="card">
+        <div class="num">02</div>
+        <div><h3>Live market pricing</h3><p>Real-time auction data across 40+ marketplaces calibrates your offer to the exact second you request it.</p></div>
+      </div>
+      <div class="card">
+        <div class="num">03</div>
+        <div><h3>Instant locked offer</h3><p>Accept and we ship a prepaid, insured kit. Payment clears the moment your device is verified.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 3 — DEVICE SELECTION ============ -->
+<section class="section right" id="devices" data-screen-label="Device selection">
+  <div class="inner">
+    <span class="eyebrow">Select your device</span>
+    <h2 class="display">Every model.<br /><span class="grad-em">Every finish.</span></h2>
+    <p class="lead">Pick your exact configuration and watch its valuation update in real time. We support flagship lineups going back six generations.</p>
+    <div class="picker">
+      <div class="swatches" id="swatches"></div>
+      <div class="spec-row">
+        <div class="spec"><span class="k">Model</span><span class="v" id="spec-model">Black Titanium</span></div>
+        <div class="spec"><span class="k">Condition</span><span class="v">Excellent</span></div>
+        <div class="spec"><span class="k">Top offer</span><span class="v accent" id="spec-offer">$642</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 4 — VALUATION ============ -->
+<section class="section right" id="value" data-screen-label="Valuation">
+  <div class="inner">
+    <span class="eyebrow">Your locked offer</span>
+    <div class="value-figure grad-em" id="big-value">$642</div>
+    <p class="lead">Guaranteed for 14 days. Paid by instant transfer the moment we verify your device — typically within an hour of arrival.</p>
+    <div class="value-meta">
+      <div class="spec"><span class="k">Paid out</span><span class="v">&lt; 1 hr</span></div>
+      <div class="spec"><span class="k">Offer held</span><span class="v">14 days</span></div>
+      <div class="spec"><span class="k">Shipping</span><span class="v accent">Free</span></div>
+    </div>
+    <div class="cta-row" style="margin-top:42px">
+      <button class="btn">Claim this offer <span class="arr">→</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="grid">
+    <div class="col" style="max-width:280px">
+      <div class="brand" style="font-family:var(--display);font-weight:700;font-size:19px;display:flex;gap:10px;align-items:center;margin-bottom:14px"><span class="dot" style="width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent)"></span>RECLAIM</div>
+      <p style="color:var(--muted);font-size:14px;line-height:1.6">The highest-value, most transparent way to trade in your smartphone. Built for people who expect more.</p>
+    </div>
+    <div class="col"><h4>Product</h4><a href="#">Valuation</a><a href="#">Trade-in</a><a href="#">Buy refurbished</a><a href="#">Business</a></div>
+    <div class="col"><h4>Company</h4><a href="#">About</a><a href="#">Sustainability</a><a href="#">Careers</a><a href="#">Press</a></div>
+    <div class="col"><h4>Support</h4><a href="#">Help center</a><a href="#">Track a kit</a><a href="#">Contact</a></div>
+  </div>
+  <div class="base">
+    <span>© 2026 Reclaim Technologies. All rights reserved.</span>
+    <span>Privacy · Terms · Cookies</span>
+  </div>
+</footer>
+
+<div class="scroll-hint" id="scroll-hint"><div class="mouse"></div>Scroll to explore</div>
+
+<!-- ============ libraries ============ -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>
